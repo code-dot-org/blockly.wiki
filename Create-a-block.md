@@ -18,6 +18,7 @@ Example: Let's create a point-to direction block.
 
 ***
 
+[[images/en_json.jpeg]]
 
 
 
