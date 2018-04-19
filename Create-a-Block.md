@@ -26,7 +26,7 @@ Section 2: Add Block to Toolbox
 
 * Put pointTo block type in the actions category.
 
-[[images/artist db.png | height = 40px]]
+[[images/artist db.png | height = 30px]]
 * This saves the new block in the database.
 
 * Required: You will need permission to access level builder.
