@@ -14,7 +14,7 @@ Section 3:
 * Add logic for new block
 
 
-# Section 1: Add Custom Block
+## Section 1: Add Custom Block
 
 [[images/define block.png | height=300px]]
 
@@ -36,7 +36,7 @@ Helpful Tip:  Reference style guide for line breaks (https://github.com/code-dot
   * This string can be translated into any language.  
 [[images/en_json.png | height = 30px]]
 
-# Section 2: Add Block to Toolbox
+## Section 2: Add Block to Toolbox
 * Add pointTo block to the def toolbox method in artist.rb
 
 [[images/category-actions.png | height = 100px]]
@@ -66,7 +66,7 @@ Helpful Tip
 * If there is no space after the last block in the desired category, place block to the right of the last block.
 
 
-# Section 3: Code generation
+## Section 3: Code generation
 * Add API for pointTo block to api.js
 * This API is called when the block is in use.  
 
