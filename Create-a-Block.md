@@ -15,12 +15,12 @@ Section 3:
 * Add logic for new block
 
 
-Section 2: Level builder
-* You will need access/permission to access level builder.
+Section 2: Add Block to Toolbox
+* Required: You will need permission to access level builder.
 
 * Click on tool box (level builder side bar)
 * Select category that has block type that was added in artist.rb
-images/category-actions.png
+[[images/toolbox-category.png]]
 * Drag the block onto the work space and paste in the correct category (link to helpful tip)
 * Click run (run is equivalent to save)
 * Confirmation that blocks has been saved will be displayed.
