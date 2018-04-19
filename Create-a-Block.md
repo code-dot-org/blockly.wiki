@@ -14,13 +14,28 @@ Section 3:
 * Add logic for new block
 
 
+Section 1: Add Custom Block
+
+[[images/define block.png | height=300px]]
+
+
 Section 2: Add Block to Toolbox
+* Add pointTo block to the def toolbox method in artist.rb
+
+[[images/category-actions.png | height = 100px]]
+
+* Put pointTo block type in the actions category.
+
+[[images/artist db.png | height = 40px]]
+* This saves the new block in the database.
+
 * Required: You will need permission to access level builder.
 
 * Click on tool box (level builder side bar)
 * Select category that has block type that was added in artist.rb
-[[images/toolbox-category.png]]
 * Drag the block onto the work space and paste in the correct category (link to helpful tip)
+[[ images/toolbox-category.png | height=400px ]]
+
 * Click run (run is equivalent to save)
 * Confirmation that blocks has been saved will be displayed.
 * Click continue and page will automatically refresh.
