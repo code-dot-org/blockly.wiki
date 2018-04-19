@@ -15,16 +15,18 @@ Section 3:
 
 
 ## Section 1: Add Custom Block
+## Define Block
+* The javascript format is used to define the block.
 
 [[images/define block.png | height=300px]]
 
 Standard parts of the block are as follows:
-Help Url ‘’ - either an empty string or a link that is inserted that describes the block and provides additional information from the blockly website
-Init: function (initializes the block)
-this.setHSV (set the color of the block) attach link for info to read up on
-this.setPreviousStatement(true) - indicates that the block will have a connector at the top
-this.setNextStatement(true)-indicates the block will have a connector at the bottom
-this.setIputsInline(true)-indicates the block will be inline and not multiple lines
+* Help Url ‘’ - either an empty string or a link to a page that provides additional information about the block
+* Init: function - creates the block's shape
+* this.setHSV (set the color of the block) 
+* this.setPreviousStatement(true) - the block will have a connector at the top
+* this.setNextStatement(true)- the block will have a connector at the bottom
+* this.setIputsInline(true)-indicates the block will be inline and not multiple lines
 
 ### Generator
 * Add a code generator to the pointTo block
@@ -32,8 +34,9 @@ this.setIputsInline(true)-indicates the block will be inline and not multiple li
 
 [[images/generator.png | height = 70px]]
 
-Helpful Tip:  Use string interpolation over string concatenation when returning values. 
-Helpful Tip:  Reference style guide for line breaks (https://github.com/code-dot-org/code-dot-org/blob/staging/STYLEGUIDE.md)
+Helpful Tips:  
+* Use string interpolation over string concatenation when returning values. 
+* Reference style guide for line breaks (https://github.com/code-dot-org/code-dot-org/blob/staging/STYLEGUIDE.md)
 
 
 ### Internationalization
@@ -69,7 +72,7 @@ Helpful Tip:  Reference style guide for line breaks (https://github.com/code-dot
 Demo
 [[images/add-new-blocks.gif]]
 
-Helpful Tip
+Helpful Tip:
 * If there is no space after the last block in the desired category, place block to the right of the last block.
 
 
