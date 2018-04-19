@@ -1,5 +1,5 @@
 
-Overview:
+# Overview:
 
 Section 1:
 * Add custom block
@@ -14,10 +14,27 @@ Section 3:
 * Add logic for new block
 
 
-Section 1: Add Custom Block
+# Section 1: Add Custom Block
 
 [[images/define block.png | height=300px]]
 
+
+
+### Generator
+* Add a code generator to the pointTo block
+   * This generates javascript code for the pointTo block (except from blockly documentation)
+
+[[images/generator.png | height = 70px]]
+
+Helpful Tip:  Use string interpolation over string concatenation when returning values. 
+Helpful Tip:  Reference style guide for line breaks (https://github.com/code-dot-org/code-dot-org/blob/staging/STYLEGUIDE.md)
+
+
+### Internationalization
+* Add the string "point to" en_json (i18n).  
+  * This string is used in msg.pointTo
+  * This string can be translated into any language.  
+[[images/en_json.png | height = 100px]]
 
 Section 2: Add Block to Toolbox
 * Add pointTo block to the def toolbox method in artist.rb
