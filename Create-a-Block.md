@@ -34,7 +34,7 @@ Helpful Tip:  Reference style guide for line breaks (https://github.com/code-dot
 * Add the string "point to" en_json (i18n).  
   * This string is used in msg.pointTo
   * This string can be translated into any language.  
-[[images/en_json.png | height = 100px]]
+[[images/en_json.png | height = 30px]]
 
 Section 2: Add Block to Toolbox
 * Add pointTo block to the def toolbox method in artist.rb
