@@ -15,12 +15,30 @@ Section 3:
 * Add logic for new block
 
 
+Section 2: Level builder
+* You will need access/permission to access level builder.
+
+* Click on tool box (level builder side bar)
+* Select category that has block type that was added in artist.rb
+images/category-actions.png
+* Drag the block onto the work space and paste in the correct category (link to helpful tip)
+* Click run (run is equivalent to save)
+* Confirmation that blocks has been saved will be displayed.
+* Click continue and page will automatically refresh.
+* Check toolbox to see new block
+* Drag block onto work space and test functionality.
+
+Demo
+[[images/add-new-blocks.gif]]
+
+Helpful Tip
+* If there is no space after the last block in the desired category, place block to the right of the last block.
 
 
 Section 3: Code generation
-Add API for pointTo block to api.js
-This API is called when the block is in use.  See Figure a
+* Add API for pointTo block to api.js
+* This API is called when the block is in use.  
 
 [[ images/pointo-api.png | height = 60px ]]
-
+* Figure a: PointTo API
 
